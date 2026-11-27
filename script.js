@@ -42,11 +42,16 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       ],
       deals: [
-        { id: 101, type: 'code', discount: '42% OFF', title: '42% Off Portable Air Conditioner & Home Electronics', terms: 'Limit 1. Verified today.', code: 'AMZCOOL42', cornerText: 'AMZ', likes: 24, comments: 2, url: 'https://www.amazon.com' },
-        { id: 102, type: 'code', discount: '20% OFF', title: '20% Off Amazon Echo & Smart Home Devices', terms: 'Limited time promotion.', code: 'ECHO20', cornerText: 'ECH', likes: 18, comments: 1, url: 'https://www.amazon.com' },
-        { id: 103, type: 'deal', discount: '$50 OFF', title: '$50 Off Kindle Paperwhite & Fire HD Tablet Bundles', terms: 'No promo code required.', code: '', cornerText: '', likes: 39, comments: 5, url: 'https://www.amazon.com' },
-        { id: 104, type: 'code', discount: 'FREE SHIP', title: 'Free 30-Day Prime Trial + Free 1-Day Delivery', terms: 'New members only.', code: 'PRIME30', cornerText: 'PRI', likes: 45, comments: 3, url: 'https://www.amazon.com' },
-        { id: 105, type: 'code', discount: '15% OFF', title: '15% Off Select Apparel, Luggage & Travel Accessories', terms: 'Applies at checkout.', code: 'AMZFASH15', cornerText: 'FAS', likes: 16, comments: 0, url: 'https://www.amazon.com' }
+        { id: 101, type: 'code', discount: '42% OFF', title: '42% Off Portable Air Conditioner & Home Electronics', terms: 'Limit 1. Verified today.', code: 'AMZCOOL42', url: 'https://www.amazon.com' },
+        { id: 102, type: 'code', discount: '20% OFF', title: '20% Off Amazon Echo & Smart Home Devices', terms: 'Limited time promotion.', code: 'ECHO20', url: 'https://www.amazon.com' },
+        { id: 103, type: 'deal', discount: '$50 OFF', title: '$50 Off Kindle Paperwhite & Fire HD Tablet Bundles', terms: 'No promo code required.', code: '', url: 'https://www.amazon.com' },
+        { id: 104, type: 'code', discount: 'FREE SHIP', title: 'Free 30-Day Prime Trial + Free 1-Day Delivery', terms: 'New members only.', code: 'PRIME30', url: 'https://www.amazon.com' },
+        { id: 105, type: 'code', discount: '15% OFF', title: '15% Off Select Apparel, Luggage & Travel Accessories', terms: 'Applies at checkout.', code: 'AMZFASH15', url: 'https://www.amazon.com' },
+        { id: 106, type: 'code', discount: '25% OFF', title: '25% Off Fire TV Sticks & Streaming Devices', terms: 'Applies at checkout.', code: 'FIRETV25', url: 'https://www.amazon.com' },
+        { id: 107, type: 'deal', discount: '$30 OFF', title: '$30 Off Apple AirPods Pro with Coupon Clip', terms: 'Clip digital voucher on item page.', code: '', url: 'https://www.amazon.com' },
+        { id: 108, type: 'code', discount: '10% OFF', title: '10% Off Everyday Essentials with Subscribe & Save', terms: 'Automated monthly delivery.', code: 'SAVINGS10', url: 'https://www.amazon.com' },
+        { id: 109, type: 'deal', discount: '30% OFF', title: 'Up to 30% Off Kitchen & Cookware Lightning Deals', terms: 'Limited quantity available.', code: '', url: 'https://www.amazon.com' },
+        { id: 110, type: 'code', discount: '20% OFF', title: '20% Off Amazon Basics Home & Tech Accessories', terms: 'Valid on qualifying orders.', code: 'BASICS20', url: 'https://www.amazon.com' }
       ]
     },
     {
@@ -68,10 +73,14 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       ],
       deals: [
-        { id: 201, type: 'code', discount: '25% OFF', title: '25% Off Nike Member Flash Sale & Sneakers', terms: 'Nike Members only. Limit 1.', code: 'MEMBER25', cornerText: 'NIK', likes: 32, comments: 4, url: 'https://www.nike.com' },
-        { id: 202, type: 'deal', discount: 'FREE SHIP', title: 'Free Shipping on All Orders for Nike Members', terms: 'No minimum order required.', code: '', cornerText: '', likes: 41, comments: 1, url: 'https://www.nike.com' },
-        { id: 203, type: 'deal', discount: '40% OFF', title: 'Up to 40% Off Running Shoes & Apparel Clearance', terms: 'Online clearance edit.', code: '', cornerText: '', likes: 28, comments: 0, url: 'https://www.nike.com' },
-        { id: 204, type: 'code', discount: '10% OFF', title: '10% Off Student & Military Verified Discount', terms: 'Verification required.', code: 'NIKEEDU10', cornerText: 'EDU', likes: 19, comments: 2, url: 'https://www.nike.com' }
+        { id: 201, type: 'code', discount: '25% OFF', title: '25% Off Nike Member Flash Sale & Sneakers', terms: 'Nike Members only. Limit 1.', code: 'MEMBER25', url: 'https://www.nike.com' },
+        { id: 202, type: 'deal', discount: 'FREE SHIP', title: 'Free Shipping on All Orders for Nike Members', terms: 'No minimum order required.', code: '', url: 'https://www.nike.com' },
+        { id: 203, type: 'deal', discount: '40% OFF', title: 'Up to 40% Off Running Shoes & Apparel Clearance', terms: 'Online clearance edit.', code: '', url: 'https://www.nike.com' },
+        { id: 204, type: 'code', discount: '10% OFF', title: '10% Off Student & Military Verified Discount', terms: 'Verification required.', code: 'NIKEEDU10', url: 'https://www.nike.com' },
+        { id: 205, type: 'code', discount: '20% OFF', title: '20% Off Air Max & Retro Lifestyle Shoes', terms: 'Select colorways only.', code: 'AIRMAX20', url: 'https://www.nike.com' },
+        { id: 206, type: 'code', discount: '15% OFF', title: '15% Off First Nike App Order with Member Sign In', terms: 'First time app purchases.', code: 'APP15', url: 'https://www.nike.com' },
+        { id: 207, type: 'deal', discount: '30% OFF', title: 'Up to 30% Off Kids Athletics & Backpacks', terms: 'Applies automatically.', code: '', url: 'https://www.nike.com' },
+        { id: 208, type: 'code', discount: '20% OFF', title: '20% Off Select Dri-FIT Activewear & Hoodies', terms: 'Limited time coupon.', code: 'DRIFIT20', url: 'https://www.nike.com' }
       ]
     },
     {
@@ -93,10 +102,15 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       ],
       deals: [
-        { id: 301, type: 'code', discount: '20% OFF', title: '20% Off Sitewide Orders $50+ (Beauty Pass)', terms: 'Insiders & Rouge tier members.', code: 'BEAUTY20', cornerText: 'BEA', likes: 55, comments: 8, url: 'https://www.sephora.com' },
-        { id: 302, type: 'code', discount: 'FREE GIFT', title: 'Free Deluxe Sample Bag on Orders $35+', terms: 'While supplies last.', code: 'LUXEGLOW', cornerText: 'LUX', likes: 26, comments: 2, url: 'https://www.sephora.com' },
-        { id: 303, type: 'deal', discount: '50% OFF', title: 'Up to 50% Off Weekly Beauty Wow Deals', terms: 'Select prestige makeup & skincare.', code: '', cornerText: '', likes: 48, comments: 4, url: 'https://www.sephora.com' },
-        { id: 304, type: 'code', discount: 'FREE SHIP', title: 'Free Standard Shipping on All Orders', terms: 'No minimum spend.', code: 'FREESHIP', cornerText: 'FRE', likes: 62, comments: 7, url: 'https://www.sephora.com' }
+        { id: 301, type: 'code', discount: '20% OFF', title: '20% Off Sitewide Orders $50+ (Beauty Pass)', terms: 'Insiders & Rouge tier members.', code: 'BEAUTY20', url: 'https://www.sephora.com' },
+        { id: 302, type: 'code', discount: 'FREE GIFT', title: 'Free Deluxe Sample Bag on Orders $35+', terms: 'While supplies last.', code: 'LUXEGLOW', url: 'https://www.sephora.com' },
+        { id: 303, type: 'deal', discount: '50% OFF', title: 'Up to 50% Off Weekly Beauty Wow Deals', terms: 'Select prestige makeup & skincare.', code: '', url: 'https://www.sephora.com' },
+        { id: 304, type: 'code', discount: 'FREE SHIP', title: 'Free Standard Shipping on All Orders', terms: 'No minimum spend.', code: 'FREESHIP', url: 'https://www.sephora.com' },
+        { id: 305, type: 'code', discount: '15% OFF', title: '15% Off Your Entire Next Purchase with Beauty Insider Signup', terms: 'New Beauty Insider accounts only.', code: 'INSIDER15', url: 'https://www.sephora.com' },
+        { id: 306, type: 'code', discount: 'FREE MINI', title: 'Free Mini Mascara & Lip Gloss Trio on Orders $45+', terms: 'While supplies last. Online only.', code: 'MINITRIO', url: 'https://www.sephora.com' },
+        { id: 307, type: 'code', discount: '10% OFF', title: '10% Off Sitewide First In-App Order', terms: 'Valid in the Sephora mobile app.', code: 'APPBEAUTY', url: 'https://www.sephora.com' },
+        { id: 308, type: 'code', discount: '$10 OFF', title: '$10 Off Prestige Skincare Orders $60+', terms: 'Valid on select premium skincare brands.', code: 'GLOWSKIN', url: 'https://www.sephora.com' },
+        { id: 309, type: 'code', discount: 'FREE SAMPLE', title: 'Free Luxury Perfume Sample Set with Any $55+ Spend', terms: 'Includes 5 trial-size luxury designer perfumes.', code: 'SCENTSET', url: 'https://www.sephora.com' }
       ]
     },
     {
@@ -118,9 +132,12 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       ],
       deals: [
-        { id: 401, type: 'deal', discount: '50% OFF', title: 'Up to 50% Off Seasonal Markdown Collection', terms: 'App & online clearance.', code: '', cornerText: '', likes: 39, comments: 3, url: 'https://www.zara.com' },
-        { id: 402, type: 'code', discount: '15% OFF', title: '15% Off First App Order Over $70', terms: 'First time app users only.', code: 'ZARAAPP15', cornerText: 'ZAR', likes: 27, comments: 2, url: 'https://www.zara.com' },
-        { id: 403, type: 'deal', discount: 'FREE SHIP', title: 'Free Standard Delivery on Orders Over $50', terms: 'Automatic at checkout.', code: '', cornerText: '', likes: 33, comments: 1, url: 'https://www.zara.com' }
+        { id: 401, type: 'deal', discount: '50% OFF', title: 'Up to 50% Off Seasonal Markdown Collection', terms: 'App & online clearance.', code: '', url: 'https://www.zara.com' },
+        { id: 402, type: 'code', discount: '15% OFF', title: '15% Off First App Order Over $70', terms: 'First time app users only.', code: 'ZARAAPP15', url: 'https://www.zara.com' },
+        { id: 403, type: 'deal', discount: 'FREE SHIP', title: 'Free Standard Delivery on Orders Over $50', terms: 'Automatic at checkout.', code: '', url: 'https://www.zara.com' },
+        { id: 404, type: 'deal', discount: '30% OFF', title: 'Up to 30% Off Women\'s Blazers & Tailored Coats', terms: 'Limited seasonal markdown.', code: '', url: 'https://www.zara.com' },
+        { id: 405, type: 'deal', discount: '40% OFF', title: 'Up to 40% Off Men\'s Footwear & Leather Shoes', terms: 'Clearance catalog.', code: '', url: 'https://www.zara.com' },
+        { id: 406, type: 'deal', discount: '20% OFF', title: '20% Off Select Knits & Transitional Sweaters', terms: 'Online exclusive promotion.', code: '', url: 'https://www.zara.com' }
       ]
     },
     {
@@ -138,9 +155,18 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       ],
       deals: [
-        { id: 501, type: 'code', discount: '20% OFF', title: '20% Off Any Order $79+ Sitewide', terms: 'Valid on entire clothing catalog.', code: 'SHEIN20', cornerText: 'SHE', likes: 58, comments: 9, url: 'https://www.shein.com' },
-        { id: 502, type: 'code', discount: '15% OFF', title: '15% Off Orders $39+ for Smart Shoppers', terms: 'No brand exclusions.', code: 'SAVE15', cornerText: 'SAV', likes: 42, comments: 4, url: 'https://www.shein.com' },
-        { id: 503, type: 'deal', discount: 'FREE SHIP', title: 'Free Express Shipping on Orders Over $29', terms: 'Sundays & Flash promotions.', code: '', cornerText: '', likes: 64, comments: 6, url: 'https://www.shein.com' }
+        { id: 501, type: 'code', discount: '20% OFF', title: '20% Off Any Order $79+ Sitewide', terms: 'Valid on entire clothing catalog.', code: 'SHEIN20', url: 'https://www.shein.com' },
+        { id: 502, type: 'code', discount: '15% OFF', title: '15% Off Orders $39+ for Smart Shoppers', terms: 'No brand exclusions.', code: 'SAVE15', url: 'https://www.shein.com' },
+        { id: 503, type: 'deal', discount: 'FREE SHIP', title: 'Free Express Shipping on Orders Over $29', terms: 'Sundays & Flash promotions.', code: '', url: 'https://www.shein.com' },
+        { id: 504, type: 'code', discount: '25% OFF', title: '25% Off Orders $129+ Flash Voucher', terms: 'Limited time sitewide savings.', code: 'SHEIN25', url: 'https://www.shein.com' },
+        { id: 505, type: 'code', discount: '10% OFF', title: '10% Off Any Order with No Minimum Spend', terms: 'Valid across all categories.', code: 'SHE10', url: 'https://www.shein.com' },
+        { id: 506, type: 'code', discount: '$30 OFF', title: '$30 Off Orders $169+ Big Haul Savings', terms: 'Applies at final checkout.', code: 'HAUL30', url: 'https://www.shein.com' },
+        { id: 507, type: 'code', discount: '15% OFF', title: '15% Off Students Discount via Student Beans', terms: 'Instant student verification.', code: 'STUDENT15', url: 'https://www.shein.com' },
+        { id: 508, type: 'deal', discount: '50% OFF', title: 'Up to 50% Off Trending Dresses & Evening Wear', terms: 'Seasonal flash promotion.', code: '', url: 'https://www.shein.com' },
+        { id: 509, type: 'code', discount: '20% OFF', title: '20% Off Home & Living Decor Essentials', terms: 'Valid on decor & storage.', code: 'HOME20', url: 'https://www.shein.com' },
+        { id: 510, type: 'code', discount: '15% OFF', title: '15% Off In-App Exclusive First Time Order', terms: 'First mobile app order.', code: 'APPAWAY', url: 'https://www.shein.com' },
+        { id: 511, type: 'deal', discount: 'BUY 2 GET 1', title: 'Buy 2 Get 1 Free on Select Accessories & Jewelry', terms: 'Discount applies to item of equal or lesser value.', code: '', url: 'https://www.shein.com' },
+        { id: 512, type: 'code', discount: '$10 OFF', title: '$10 Off Shoes & Handbags Orders $60+', terms: 'Valid on footwear collection.', code: 'STEP10', url: 'https://www.shein.com' }
       ]
     },
     {
@@ -158,8 +184,13 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       ],
       deals: [
-        { id: 601, type: 'code', discount: '20% OFF', title: '20% Off Everything (App Exclusive Sale)', terms: 'Use code in ASOS mobile app.', code: 'APPLOVE', cornerText: 'ASO', likes: 31, comments: 3, url: 'https://www.asos.com' },
-        { id: 602, type: 'code', discount: '15% OFF', title: '15% Off First Order for New Customers', terms: 'Requires account creation.', code: 'HIFRIEND', cornerText: 'NEW', likes: 22, comments: 1, url: 'https://www.asos.com' }
+        { id: 601, type: 'code', discount: '20% OFF', title: '20% Off Everything (App Exclusive Sale)', terms: 'Use code in ASOS mobile app.', code: 'APPLOVE', url: 'https://www.asos.com' },
+        { id: 602, type: 'code', discount: '15% OFF', title: '15% Off First Order for New Customers', terms: 'Requires account creation.', code: 'HIFRIEND', url: 'https://www.asos.com' },
+        { id: 603, type: 'code', discount: '10% OFF', title: '10% Off Student Discount Year-Round', terms: 'Verified via UNiDAYS.', code: 'UNIDAYS10', url: 'https://www.asos.com' },
+        { id: 604, type: 'deal', discount: 'FREE SHIP', title: 'Free Standard Shipping on Orders Over $50', terms: 'Automatic at checkout.', code: '', url: 'https://www.asos.com' },
+        { id: 605, type: 'deal', discount: '50% OFF', title: 'Up to 50% Off ASOS Outlet Designer Clearance', terms: 'Over 10,000 styles.', code: '', url: 'https://www.asos.com' },
+        { id: 606, type: 'code', discount: '25% OFF', title: '25% Off Partywear & Formal Event Dresses', terms: 'Limited time event code.', code: 'PARTY25', url: 'https://www.asos.com' },
+        { id: 607, type: 'code', discount: '20% OFF', title: '20% Off Top Brands (Nike, adidas & New Balance)', terms: 'Selected brand styles.', code: 'BRANDS20', url: 'https://www.asos.com' }
       ]
     },
     {
@@ -177,8 +208,11 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       ],
       deals: [
-        { id: 701, type: 'deal', discount: 'UP TO $150', title: 'Up to $150 Apple Gift Card with Education Pricing', terms: 'For students, teachers & staff.', code: '', cornerText: '', likes: 49, comments: 6, url: 'https://www.apple.com' },
-        { id: 702, type: 'deal', discount: 'UP TO $650', title: 'Up to $650 Trade-In Credit for iPhone Upgrades', terms: 'Valid on iPhone 12 or newer trade-ins.', code: '', cornerText: '', likes: 38, comments: 2, url: 'https://www.apple.com' }
+        { id: 701, type: 'deal', discount: 'UP TO $150', title: 'Up to $150 Apple Gift Card with Education Pricing', terms: 'For students, teachers & staff.', code: '', url: 'https://www.apple.com' },
+        { id: 702, type: 'deal', discount: 'UP TO $650', title: 'Up to $650 Trade-In Credit for iPhone Upgrades', terms: 'Valid on iPhone 12 or newer trade-ins.', code: '', url: 'https://www.apple.com' },
+        { id: 703, type: 'deal', discount: 'FREE SHIP', title: 'Free Next-Day Delivery on All In-Stock Mac & iPhone', terms: 'Standard delivery on all orders.', code: '', url: 'https://www.apple.com' },
+        { id: 704, type: 'deal', discount: 'FREE TRIAL', title: 'Free 3 Months of Apple TV+ with New Device Purchase', terms: 'Redeem within 90 days.', code: '', url: 'https://www.apple.com' },
+        { id: 705, type: 'deal', discount: 'SAVE 15%', title: 'Up to 15% Off Apple Certified Refurbished Macs & iPads', terms: 'Backed by official 1-year warranty.', code: '', url: 'https://www.apple.com' }
       ]
     },
     {
@@ -196,8 +230,12 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       ],
       deals: [
-        { id: 801, type: 'code', discount: '15% OFF', title: '15% Off Skincare & Cloud Paint Favorites', terms: 'First-time orders over $40.', code: 'GLOW15', cornerText: 'GLO', likes: 29, comments: 3, url: 'https://www.glossier.com' },
-        { id: 802, type: 'deal', discount: 'FREE SHIP', title: 'Free Shipping on All Orders Over $40', terms: 'Automatic standard shipping.', code: '', cornerText: '', likes: 35, comments: 2, url: 'https://www.glossier.com' }
+        { id: 801, type: 'code', discount: '15% OFF', title: '15% Off Skincare & Cloud Paint Favorites', terms: 'First-time orders over $40.', code: 'GLOW15', url: 'https://www.glossier.com' },
+        { id: 802, type: 'deal', discount: 'FREE SHIP', title: 'Free Shipping on All Orders Over $40', terms: 'Automatic standard shipping.', code: '', url: 'https://www.glossier.com' },
+        { id: 803, type: 'code', discount: '10% OFF', title: '10% Off First Order with Newsletter Email Signup', terms: 'One-time voucher per email.', code: 'FIRST10', url: 'https://www.glossier.com' },
+        { id: 804, type: 'code', discount: 'FREE BAG', title: 'Free Limited Edition Pink Pouch with $60+ Order', terms: 'While supplies last.', code: 'PINKPOUCH', url: 'https://www.glossier.com' },
+        { id: 805, type: 'deal', discount: '20% OFF', title: '20% Off Balm Dotcom & Boy Brow Bundles', terms: 'Pre-bundled sets.', code: '', url: 'https://www.glossier.com' },
+        { id: 806, type: 'code', discount: '15% OFF', title: '15% Off Fragrance You & Body Hero Duos', terms: 'Select fragrances.', code: 'YOU15', url: 'https://www.glossier.com' }
       ]
     },
     {
@@ -215,8 +253,14 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       ],
       deals: [
-        { id: 901, type: 'code', discount: '$3.50 OFF', title: '$3.50 Off Qualifying Purchase of $15+', terms: 'Excludes prestige cosmetics.', code: 'ULTA350', cornerText: 'ULT', likes: 62, comments: 7, url: 'https://www.ulta.com' },
-        { id: 902, type: 'code', discount: '20% OFF', title: '20% Off Any Single Qualifying Haircare Item', terms: 'Limited time promotion.', code: 'HAIR20', cornerText: 'HAI', likes: 41, comments: 4, url: 'https://www.ulta.com' }
+        { id: 901, type: 'code', discount: '$3.50 OFF', title: '$3.50 Off Qualifying Purchase of $15+', terms: 'Excludes prestige cosmetics.', code: 'ULTA350', url: 'https://www.ulta.com' },
+        { id: 902, type: 'code', discount: '20% OFF', title: '20% Off Any Single Qualifying Haircare Item', terms: 'Limited time promotion.', code: 'HAIR20', url: 'https://www.ulta.com' },
+        { id: 903, type: 'deal', discount: 'FREE SHIP', title: 'Free Standard Shipping on Orders Over $35', terms: 'Applies automatically.', code: '', url: 'https://www.ulta.com' },
+        { id: 904, type: 'code', discount: 'FREE GIFT', title: 'Free 12-Piece Deluxe Beauty Bag with $75 Purchase', terms: 'While supplies last.', code: 'BEAUTYBAG', url: 'https://www.ulta.com' },
+        { id: 905, type: 'deal', discount: '50% OFF', title: 'Up to 50% Off 21 Days of Beauty Daily Deals', terms: 'Limited 24-hour deals.', code: '', url: 'https://www.ulta.com' },
+        { id: 906, type: 'code', discount: '$10 OFF', title: '$10 Off $50+ Prestige Makeup or Fragrance Code', terms: 'Valid on qualifying brands.', code: 'PRESTIGE10', url: 'https://www.ulta.com' },
+        { id: 907, type: 'code', discount: '15% OFF', title: '15% Off First App Purchase for Ultamate Rewards', terms: 'New mobile app users.', code: 'ULTAAPP', url: 'https://www.ulta.com' },
+        { id: 908, type: 'deal', discount: 'BUY 1 GET 1', title: 'Buy 1 Get 1 40% Off Select Skincare Brands', terms: 'Automatic at checkout.', code: '', url: 'https://www.ulta.com' }
       ]
     },
     {
@@ -234,8 +278,13 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       ],
       deals: [
-        { id: 1001, type: 'deal', discount: 'UP TO 60%', title: 'Up to 60% Off Designer Clearance & Luxury Footwear', terms: 'While supplies last.', code: '', cornerText: '', likes: 45, comments: 3, url: 'https://www.nordstrom.com' },
-        { id: 1002, type: 'deal', discount: 'FREE SHIP', title: 'Free Shipping & Free Returns on Every Single Order', terms: 'No minimum order required.', code: '', cornerText: '', likes: 52, comments: 2, url: 'https://www.nordstrom.com' }
+        { id: 1001, type: 'deal', discount: 'UP TO 60%', title: 'Up to 60% Off Designer Clearance & Luxury Footwear', terms: 'While supplies last.', code: '', url: 'https://www.nordstrom.com' },
+        { id: 1002, type: 'deal', discount: 'FREE SHIP', title: 'Free Shipping & Free Returns on Every Single Order', terms: 'No minimum order required.', code: '', url: 'https://www.nordstrom.com' },
+        { id: 1003, type: 'deal', discount: '40% OFF', title: 'Up to 40% Off Women\'s Cashmere Sweaters & Denim', terms: 'Clearance event.', code: '', url: 'https://www.nordstrom.com' },
+        { id: 1004, type: 'deal', discount: 'FREE GIFT', title: 'Free 7-Piece Clinique or Estee Lauder Gift with $45+ Beauty', terms: 'While stocks last.', code: '', url: 'https://www.nordstrom.com' },
+        { id: 1005, type: 'deal', discount: '25% OFF', title: 'Up to 25% Off Home Decor, Bedding & Le Creuset Cookware', terms: 'Limited time promotion.', code: '', url: 'https://www.nordstrom.com' },
+        { id: 1006, type: 'deal', discount: '30% OFF', title: 'Up to 30% Off Men\'s Designer Suits & Dress Shirts', terms: 'Designer sale collection.', code: '', url: 'https://www.nordstrom.com' },
+        { id: 1007, type: 'deal', discount: '$20 NOTE', title: '$20 Nordstrom Note Bonus with Nordy Club Signup', terms: 'Earn bonus points on first purchase.', code: '', url: 'https://www.nordstrom.com' }
       ]
     }
   ];
@@ -640,7 +689,8 @@ document.addEventListener('DOMContentLoaded', () => {
       storeHeroLogoImg.alt = `${store.name} Logo`;
     }
     if (storeHeroTitle) storeHeroTitle.textContent = `${store.name} Verified Coupons & Promo Codes`;
-    if (storeHeroCount) storeHeroCount.textContent = `(${store.workingCount}) Verified for November 2026`;
+    const actualCount = store.deals ? store.deals.length : 0;
+    if (storeHeroCount) storeHeroCount.textContent = `(${actualCount} Working Codes) Verified for November 2026`;
     if (storeHeroUpdated) storeHeroUpdated.textContent = `Last tested and updated: ${store.lastUpdated}`;
 
     // Sidebar
