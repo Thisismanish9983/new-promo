@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Customer Support &amp; Contact - TruePromo. Reach out with coupon inquiries, report broken promo codes, or merchant feedback.">
+  <title>Customer Support &amp; Contact Us | TruePromo.com</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container">
+      
+      <!-- Left: Logo & Nav -->
+      <div class="site-header__left">
+        <a href="index.html" class="site-header__logo">
+          <div class="site-header__logo-badge">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+              <line x1="7" y1="7" x2="7.01" y2="7"></line>
+            </svg>
+          </div>
+          <div class="logo-title">
+            <span class="logo-title-main">True<span>Promo</span></span>
+            <span class="logo-subtitle">Verified Deals</span>
+          </div>
+        </a>
+
+        <nav class="site-header__nav" id="mainNav">
+          <ul class="site-header__menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#stores">Stores</a></li>
+            <li><a href="index.html#deals">Top Deals</a></li>
+            <li><a href="blog.html">Blogs</a></li>
+            
+            <!-- Affiliate Button with Tooltip Display on Hover -->
+            <li class="nav-item-affiliate">
+              <button type="button" class="nav-affiliate-btn" id="affiliateNavBtn">Affiliate</button>
+              <div class="affiliate-tooltip" id="affiliateTooltip">
+                <p>some links on this website is Affiliate links. we may earn a commission at no extra cost to you. Our content remains independent and research based</p>
+              </div>
+            </li>
+
+            <li><a href="about.html">About</a></li>
+            <li><a href="support.html" class="active">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Right Header -->
+      <div class="site-header__right">
+        <div class="site-header__search">
+          <div class="site-header__searchbox">
+            <input placeholder="Search deals..." id="searchKey" type="text" autocomplete="off" />
+            <button type="button" id="searchBtn" aria-label="Search">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <a href="index.html#deals" class="header-cta-btn">
+          <span>Find Deals</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+
+        <button class="site-header__toggle" id="menuToggle" aria-label="Toggle navigation">&#9776;</button>
+      </div>
+
+      <!-- Mobile Backdrop -->
+      <div class="mobile-backdrop" id="mobileBackdrop"></div>
+
+      <!-- Mobile Nav Drawer -->
+      <div class="site-header__mobile-nav" id="mobileNav">
+        <button class="site-header__mobile-close" id="mobileCloseBtn" aria-label="Close menu">&times;</button>
+        <ul class="site-header__menu--mobile">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#stores">Stores</a></li>
+          <li><a href="index.html#deals">Top Deals</a></li>
+          <li><a href="blog.html">Shopping Blogs &amp; Guides</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="support.html">Contact Support</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="cookies-policy.html">Cookies Policy</a></li>
+        </ul>
+        <div class="mobile-affiliate-box">
+          <strong>Affiliate Disclosure:</strong>
+          <p style="margin-top: 0.35rem; font-size: 0.8rem; line-height: 1.5;">some links on this website is Affiliate links. we may earn a commission at no extra cost to you. Our content remains independent and research based</p>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>&rsaquo;</span>
+        <span>Support</span>
+      </div>
+      <h1 class="page-title">Customer Support &amp; Inquiries</h1>
+      <p class="page-subtitle">Need help with a promo code, have feedback, or want to report an expired deal? Our team is here to assist you.</p>
+    </div>
+  </section>
+
+  <!-- Support Main Layout -->
+  <main class="page-content-wrapper" style="padding-bottom: 5rem;">
+    <div class="container">
+      
+      <div class="support-layout">
+        
+        <!-- Left: Support Form -->
+        <div class="support-form-card">
+          <h2 style="font-size: 1.6rem; font-weight: 800; color: #0f172a; margin-bottom: 0.5rem;">
+            Send Us a Message
+          </h2>
+          <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 2rem;">
+            Fill out the form below. We respond to all shopper and merchant inquiries within 24 business hours.
+          </p>
+
+          <!-- Success Alert -->
+          <div id="contactSuccessAlert" style="display: none; background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: var(--radius-md); padding: 1.25rem; margin-bottom: 1.75rem; color: #065f46;">
+            <h4 style="font-size: 1.05rem; font-weight: 700; margin-bottom: 0.25rem;">&#10003; Message Received!</h4>
+            <p style="font-size: 0.9rem; margin: 0;">Thank you for contacting TruePromo. Our support team will review your message and reply to your email address shortly.</p>
+          </div>
+
+          <form id="customerSupportForm" novalidate>
+            <div class="form-group">
+              <label for="contactName">Your Name <span style="color: #ef4444;">*</span></label>
+              <input type="text" id="contactName" class="form-control" placeholder="Enter your full name" required />
+              <div class="form-error" id="nameError">Please enter your name (at least 2 characters).</div>
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail">Email Address <span style="color: #ef4444;">*</span></label>
+              <input type="email" id="contactEmail" class="form-control" placeholder="example@email.com" required />
+              <div class="form-error" id="emailError">Please enter a valid email address.</div>
+            </div>
+
+            <div class="form-group">
+              <label for="contactSubject">Inquiry Topic</label>
+              <select id="contactSubject" class="form-control">
+                <option value="general">General Question</option>
+                <option value="broken-code">Report an Expired / Broken Promo Code</option>
+                <option value="partnership">Merchant Partnership / Listing Inquiry</option>
+                <option value="privacy">Privacy &amp; Data Request</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage">Your Message <span style="color: #ef4444;">*</span></label>
+              <textarea id="contactMessage" class="form-control" rows="5" placeholder="Include merchant name, code details, or your question here..." required></textarea>
+              <div class="form-error" id="messageError">Please enter your message (at least 10 characters).</div>
+            </div>
+
+            <button type="submit" class="btn-primary" style="width: 100%; justify-content: center; padding: 0.95rem; font-size: 1rem;">
+              <span>Send Support Message</span>
+              <span>&rarr;</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Right: Contact Channels & FAQs (STRICTLY NO WHATSAPP, NO SOCIAL MEDIA) -->
+        <div style="display: flex; flex-direction: column; gap: 2rem;">
+          
+          <!-- Direct Support Channel Box -->
+          <div style="background: #ffffff; border: 1px solid var(--border-light); border-radius: var(--radius-xl); padding: 2rem; box-shadow: var(--shadow-sm);">
+            <h3 style="font-size: 1.25rem; font-weight: 750; color: #0f172a; margin-bottom: 1.25rem;">
+              Direct Support Channels
+            </h3>
+            
+            <div style="display: flex; flex-direction: column; gap: 1.25rem;">
+              <div style="display: flex; align-items: flex-start; gap: 1rem;">
+                <div style="width: 42px; height: 42px; border-radius: var(--radius-md); background: var(--primary-light); color: var(--primary); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <h4 style="font-size: 0.95rem; font-weight: 700; color: #0f172a;">Shopper Email Support</h4>
+                  <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 0.25rem;">For questions regarding coupons, savings, or technical bugs:</p>
+                  <a href="mailto:support@truepromo.com" style="color: var(--primary); font-weight: 600; font-size: 0.92rem;">support@truepromo.com</a>
+                </div>
+              </div>
+
+              <div style="display: flex; align-items: flex-start; gap: 1rem;">
+                <div style="width: 42px; height: 42px; border-radius: var(--radius-md); background: #ecfdf5; color: var(--success-dark); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <h4 style="font-size: 0.95rem; font-weight: 700; color: #0f172a;">Support Working Hours</h4>
+                  <p style="font-size: 0.88rem; color: var(--text-muted); line-height: 1.5;">Monday – Friday: 9:00 AM – 6:00 PM EST<br>Weekend ticket reviews within 24 hours.</p>
+                </div>
+              </div>
+
+              <div style="display: flex; align-items: flex-start; gap: 1rem;">
+                <div style="width: 42px; height: 42px; border-radius: var(--radius-md); background: #eff6ff; color: var(--primary); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                    <polyline points="10 9 9 9 8 9"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <h4 style="font-size: 0.95rem; font-weight: 700; color: #0f172a;">Editorial Code Reports</h4>
+                  <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 0.25rem;">Found a code that failed on merchant checkout?</p>
+                  <p style="font-size: 0.88rem; color: var(--text-main); font-weight: 500;">Mention the store name and code in the form; our verification team will test and update it immediately.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick FAQ Box -->
+          <div style="background: #ffffff; border: 1px solid var(--border-light); border-radius: var(--radius-xl); padding: 2rem; box-shadow: var(--shadow-sm);">
+            <h3 style="font-size: 1.15rem; font-weight: 750; color: #0f172a; margin-bottom: 1rem;">
+              Frequently Asked Questions
+            </h3>
+            
+            <div style="display: flex; flex-direction: column; gap: 1rem;">
+              <div>
+                <h4 style="font-size: 0.92rem; font-weight: 700; color: #0f172a; margin-bottom: 0.25rem;">Does TruePromo charge shoppers any fees?</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5;">Never. TruePromo is completely 100% free for all shoppers.</p>
+              </div>
+              <div style="border-top: 1px solid var(--border-light); padding-top: 0.75rem;">
+                <h4 style="font-size: 0.92rem; font-weight: 700; color: #0f172a; margin-bottom: 0.25rem;">Why did a coupon code show an error at checkout?</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5;">Retailers occasionally enforce minimum spend thresholds, exclude specific brand collections, or end flash sales earlier than planned.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Site Footer (Strictly NO Social Media Links, NO WhatsApp) -->
+  <footer class="site-footer">
+    <div class="site-footer__top">
+      <div class="container">
+        <div class="site-footer__grid">
+          
+          <div class="footer-brand">
+            <a href="index.html" class="site-header__logo" style="margin-bottom: 1rem;">
+              <div class="site-header__logo-badge">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+                  <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                </svg>
+              </div>
+              <div class="logo-title">
+                <span class="logo-title-main" style="color: #ffffff;">True<span>Promo</span></span>
+                <span class="logo-subtitle">Verified Deals</span>
+              </div>
+            </a>
+            <p>Your trusted, independent destination for verified coupons, promo codes, and real shopping savings. Hand-checked daily for smart online shoppers.</p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Popular Stores</h4>
+            <ul>
+              <li><a href="store.html?id=amazon">Amazon Coupons</a></li>
+              <li><a href="store.html?id=nike">Nike Promo Codes</a></li>
+              <li><a href="store.html?id=sephora">Sephora Discount Deals</a></li>
+              <li><a href="store.html?id=zara">Zara Sales</a></li>
+              <li><a href="store.html?id=apple">Apple Savings</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="index.html#stores">All Stores</a></li>
+              <li><a href="index.html#deals">Top Deals</a></li>
+              <li><a href="blog.html">Shopping Blogs &amp; Guides</a></li>
+              <li><a href="about.html">About TruePromo</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Help &amp; Legal</h4>
+            <ul>
+              <li><a href="support.html">Customer Support</a></li>
+              <li><a href="privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="cookies-policy.html">Cookies Policy</a></li>
+              <li><a href="#" class="cookie-pref-trigger">Cookie Preferences</a></li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <div class="container">
+        <div class="footer-bottom-flex">
+          <p>&copy; 2026 TruePromo.com. All rights reserved. Zero fake codes guaranteed.</p>
+          <div class="footer-fineprint-links">
+            <a href="index.html#stores">Stores</a>
+            <span>&bull;</span>
+            <a href="index.html#deals">Top Deals</a>
+            <span>&bull;</span>
+            <a href="blog.html">Blogs</a>
+            <span>&bull;</span>
+            <a href="about.html">About Us</a>
+            <span>&bull;</span>
+            <a href="support.html">Support</a>
+            <span>&bull;</span>
+            <a href="privacy-policy.html">Privacy</a>
+            <span>&bull;</span>
+            <a href="cookies-policy.html">Cookies</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toastMessage" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

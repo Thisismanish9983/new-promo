@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TruePromo - Hand-verified coupon codes, exclusive discount vouchers, and daily deals for top online stores.">
+  <title>TruePromo - Verified Coupons &amp; Daily Discount Deals</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container">
+      
+      <!-- Left side: Brand Logo + Navigation -->
+      <div class="site-header__left">
+        <a href="index.html" class="site-header__logo">
+          <div class="site-header__logo-badge">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+              <line x1="7" y1="7" x2="7.01" y2="7"></line>
+            </svg>
+          </div>
+          <div class="logo-title">
+            <span class="logo-title-main">True<span>Promo</span></span>
+            <span class="logo-subtitle">Verified Deals</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Bar -->
+        <nav class="site-header__nav" id="mainNav">
+          <ul class="site-header__menu">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="#stores">Stores</a></li>
+            <li><a href="#deals">Top Deals</a></li>
+            <li><a href="blog.html">Blogs</a></li>
+            
+            <!-- Affiliate Button with Hover & Tap Tooltip Display -->
+            <li class="nav-item-affiliate">
+              <button type="button" class="nav-affiliate-btn" id="affiliateNavBtn">Affiliate</button>
+              <div class="affiliate-tooltip" id="affiliateTooltip">
+                <p>some links on this website is Affiliate links. we may earn a commission at no extra cost to you. Our content remains independent and research based</p>
+              </div>
+            </li>
+
+            <li><a href="about.html">About</a></li>
+            <li><a href="support.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Right side: Search Box, CTA & Mobile Toggle -->
+      <div class="site-header__right">
+        <div class="site-header__search">
+          <div class="site-header__searchbox">
+            <input placeholder="Search deals or stores..." id="searchKey" type="text" autocomplete="off" />
+            <button type="button" id="searchBtn" aria-label="Search">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <a href="#deals" class="header-cta-btn">
+          <span>Find Deals</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+
+        <button class="site-header__toggle" id="menuToggle" aria-label="Toggle navigation">&#9776;</button>
+      </div>
+
+      <!-- Mobile Backdrop -->
+      <div class="mobile-backdrop" id="mobileBackdrop"></div>
+
+      <!-- Mobile Nav Drawer -->
+      <div class="site-header__mobile-nav" id="mobileNav">
+        <button class="site-header__mobile-close" id="mobileCloseBtn" aria-label="Close menu">&times;</button>
+        <ul class="site-header__menu--mobile">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#stores" class="mobile-close-action">Stores</a></li>
+          <li><a href="#deals" class="mobile-close-action">Top Deals</a></li>
+          <li><a href="blog.html">Shopping Blogs &amp; Guides</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="support.html">Contact Support</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="cookies-policy.html">Cookies Policy</a></li>
+        </ul>
+        <div class="mobile-affiliate-box">
+          <strong>Affiliate Disclosure:</strong>
+          <p style="margin-top: 0.35rem; font-size: 0.8rem; line-height: 1.5;">some links on this website is Affiliate links. we may earn a commission at no extra cost to you. Our content remains independent and research based</p>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-grid">
+        
+        <!-- Left Hero Content -->
+        <div class="hero-content">
+          <div class="hero-pill-badge">
+            <span class="dot"></span>
+            <span>NEXT-GEN VERIFIED DEALS PLATFORM</span>
+          </div>
+          <h1 class="hero-title">
+            Unlocking Genuine <span>Savings</span> People Love.
+          </h1>
+          <p class="hero-subtitle">
+            We connect smart online shoppers with 100% hand-tested promo codes, secret discount vouchers, and daily promotions across premier global brands.
+          </p>
+          <div class="hero-actions">
+            <a href="#deals" class="btn-primary">
+              <span>Explore Top Deals</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="blog.html" class="btn-secondary">
+              <span>Read Savings Guides</span>
+            </a>
+          </div>
+          <div class="hero-trust-list">
+            <div class="hero-trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Zero expired coupon clutter</span>
+            </div>
+            <div class="hero-trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Tested on real checkouts daily</span>
+            </div>
+            <div class="hero-trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>100% Free &amp; Independent</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Stores Section -->
+  <section class="section" id="stores">
+    <div class="container">
+      <div class="section-title-wrap">
+        <div>
+          <h2 class="section-title">Popular Stores</h2>
+          <p class="section-subtitle">Click any brand to view all tested promo codes and savings strategies.</p>
+        </div>
+      </div>
+      <div class="store-grid" id="storeGrid">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Top Deals Section -->
+  <section class="section" id="deals" style="background: #ffffff; border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light);">
+    <div class="container">
+      <div class="section-title-wrap">
+        <div>
+          <h2 class="section-title">Top Hand-Tested Deals</h2>
+          <p class="section-subtitle">Active discounts tested and verified by our editorial shopping team.</p>
+        </div>
+        <div class="deals-filter-bar">
+          <button type="button" class="pill-filter active" data-filter="all">All Deals</button>
+          <button type="button" class="pill-filter" data-filter="codes">Coupon Codes</button>
+          <button type="button" class="pill-filter" data-filter="sales">Direct Sales</button>
+        </div>
+      </div>
+      <div class="deal-grid" id="dealGrid">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Blog Insights with Clear Photos -->
+  <section class="section" id="blogs">
+    <div class="container">
+      <div class="section-title-wrap">
+        <div>
+          <h2 class="section-title">Smart Shopping Insights &amp; Guides</h2>
+          <p class="section-subtitle">Expert tricks, coupon stacking methods, and store sales calendars.</p>
+        </div>
+        <div>
+          <a href="blog.html" class="btn-secondary" style="padding: 0.6rem 1.35rem; font-size: 0.9rem;">
+            <span>View All Guides &rarr;</span>
+          </a>
+        </div>
+      </div>
+      <div class="blog-grid" id="featuredBlogGrid">
+        <!-- Rendered dynamically by script.js with high quality photos -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Categories Accordion -->
+  <section class="section" id="categories" style="background: #ffffff; border-top: 1px solid var(--border-light);">
+    <div class="container">
+      <div class="accordion-wrapper is-open" id="accordionWrapper">
+        <button type="button" class="accordion-trigger" id="accordionTrigger">
+          <span>Explore Verified Coupons by Category</span>
+          <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+        <div class="accordion-content">
+          <div class="category-tags-grid">
+            <a href="#deals" class="category-tag-item">
+              <span>Electronics &amp; Smart Tech</span>
+              <span>&rarr;</span>
+            </a>
+            <a href="#deals" class="category-tag-item">
+              <span>Women's Apparel &amp; Fashion</span>
+              <span>&rarr;</span>
+            </a>
+            <a href="#deals" class="category-tag-item">
+              <span>Beauty, Makeup &amp; Skincare</span>
+              <span>&rarr;</span>
+            </a>
+            <a href="#deals" class="category-tag-item">
+              <span>Footwear &amp; Running Sneakers</span>
+              <span>&rarr;</span>
+            </a>
+            <a href="#deals" class="category-tag-item">
+              <span>Men's Casual &amp; Outerwear</span>
+              <span>&rarr;</span>
+            </a>
+            <a href="#deals" class="category-tag-item">
+              <span>Designer Bags &amp; Luxury Fashion</span>
+              <span>&rarr;</span>
+            </a>
+            <a href="#deals" class="category-tag-item">
+              <span>Fragrances &amp; Cosmetics Kits</span>
+              <span>&rarr;</span>
+            </a>
+            <a href="#deals" class="category-tag-item">
+              <span>Activewear &amp; Gym Apparel</span>
+              <span>&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="section">
+    <div class="container">
+      <div class="newsletter-card">
+        <div class="newsletter-info">
+          <h2>Get Exclusive Coupon Alerts In Your Inbox</h2>
+          <p>Join thousands of smart shoppers who receive our weekly curated list of working codes and flash retail promotions.</p>
+        </div>
+        <div class="newsletter-form-box">
+          <form id="newsletterForm" class="newsletter-input-group">
+            <input type="email" id="newsletterEmail" placeholder="Enter your email address..." required />
+            <button type="submit">Subscribe</button>
+          </form>
+          <p class="newsletter-disclaimer">
+            Zero spam. Unsubscribe anytime with 1 click. Read our <a href="privacy-policy.html">Privacy Policy</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What We Do / Editorial Standards -->
+  <section class="section" id="about-preview" style="background: #ffffff; border-top: 1px solid var(--border-light);">
+    <div class="container">
+      <div class="section-title-wrap" style="justify-content: center; text-align: center;">
+        <div>
+          <h2 class="section-title">Why Smart Shoppers Trust TruePromo</h2>
+          <p class="section-subtitle">We are committed to honest, accurate, and completely transparent shopping savings.</p>
+        </div>
+      </div>
+      <div class="editorial-grid">
+        <div class="editorial-card">
+          <div class="editorial-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+          </div>
+          <h3>Manual Daily Testing</h3>
+          <p>Every single promo code on TruePromo is hand-tested in real merchant shopping carts by our dedicated editors before being approved.</p>
+        </div>
+        <div class="editorial-card">
+          <div class="editorial-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+          </div>
+          <h3>Research &amp; Editorial Independence</h3>
+          <p>Our promotional guides and ratings are 100% independent. Merchant relationships never influence our rankings or honest deal assessments.</p>
+        </div>
+        <div class="editorial-card">
+          <div class="editorial-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+          </div>
+          <h3>Clear Affiliate Disclosure</h3>
+          <p>We believe in full transparency. When you shop through our verified links, we may earn a modest commission at absolutely zero additional cost to you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Site Footer (Strictly NO Social Media Links, NO WhatsApp) -->
+  <footer class="site-footer">
+    <div class="site-footer__top">
+      <div class="container">
+        <div class="site-footer__grid">
+          
+          <div class="footer-brand">
+            <a href="index.html" class="site-header__logo" style="margin-bottom: 1rem;">
+              <div class="site-header__logo-badge">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+                  <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                </svg>
+              </div>
+              <div class="logo-title">
+                <span class="logo-title-main" style="color: #ffffff;">True<span>Promo</span></span>
+                <span class="logo-subtitle">Verified Deals</span>
+              </div>
+            </a>
+            <p>Your trusted, independent destination for verified coupons, promo codes, and real shopping savings. Hand-checked daily for smart online shoppers.</p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Popular Stores</h4>
+            <ul>
+              <li><a href="store.html?id=amazon">Amazon Coupons</a></li>
+              <li><a href="store.html?id=nike">Nike Promo Codes</a></li>
+              <li><a href="store.html?id=sephora">Sephora Discount Deals</a></li>
+              <li><a href="store.html?id=zara">Zara Sales</a></li>
+              <li><a href="store.html?id=apple">Apple Savings</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#stores">All Stores</a></li>
+              <li><a href="#deals">Top Deals</a></li>
+              <li><a href="blog.html">Shopping Blogs &amp; Guides</a></li>
+              <li><a href="about.html">About TruePromo</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Help &amp; Legal</h4>
+            <ul>
+              <li><a href="support.html">Customer Support</a></li>
+              <li><a href="privacy-policy.html">Privacy Policy</a></li>
+              <li><a href="cookies-policy.html">Cookies Policy</a></li>
+              <li><a href="#" class="cookie-pref-trigger">Cookie Preferences</a></li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <div class="container">
+        <div class="footer-bottom-flex">
+          <p>&copy; 2026 TruePromo.com. All rights reserved. Zero fake codes guaranteed.</p>
+          <div class="footer-fineprint-links">
+            <a href="index.html#stores">Stores</a>
+            <span>&bull;</span>
+            <a href="index.html#deals">Top Deals</a>
+            <span>&bull;</span>
+            <a href="blog.html">Blogs</a>
+            <span>&bull;</span>
+            <a href="about.html">About Us</a>
+            <span>&bull;</span>
+            <a href="support.html">Support</a>
+            <span>&bull;</span>
+            <a href="privacy-policy.html">Privacy</a>
+            <span>&bull;</span>
+            <a href="cookies-policy.html">Cookies</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Coupon Reveal Success Modal -->
+  <div id="couponSuccessModal" class="custom-modal-overlay" style="display: none;">
+    <div class="custom-modal-dialog">
+      <div class="custom-modal-header">
+        <div style="display: flex; align-items: center; gap: 0.75rem;">
+          <h3 id="modalStoreTitle">Verified Promo Code</h3>
+        </div>
+        <button type="button" class="custom-modal-close" id="closeCouponModal" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="custom-modal-body">
+        <div class="modal-brand-badge">
+          <img id="modalStoreLogoImg" src="" alt="Store Logo" style="max-width: 100%; max-height: 100%; object-fit: contain;" />
+        </div>
+        <h4 class="modal-deal-title" id="modalDealTitle">Discount Offer</h4>
+        <div class="coupon-box">
+          <span class="coupon-code-text" id="modalCodeText">PROMO20</span>
+          <button type="button" class="copy-btn" id="copyCodeBtn">Copy Code</button>
+        </div>
+        <p class="modal-instruction">
+          Code copied to clipboard! Paste this promo code during checkout at <strong id="modalStoreNameText">Merchant</strong>.
+        </p>
+      </div>
+      <div class="custom-modal-footer">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="modal-visit-btn" id="modalStoreUrlBtn">
+          <span>Go to Merchant Store</span>
+          <span>&rarr;</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Blog Reader Modal with Photo -->
+  <div id="articleReaderModal" class="custom-modal-overlay" style="display: none;">
+    <div class="custom-modal-dialog article-reader-dialog">
+      <div class="custom-modal-header">
+        <h3 id="readerModalTitle">Shopping Guide</h3>
+        <button type="button" class="custom-modal-close" id="closeReaderModal" aria-label="Close guide">&times;</button>
+      </div>
+      <div class="article-reader-body" id="readerModalBody">
+        <!-- Rendered with rich photo and article contents -->
+      </div>
+      <div class="custom-modal-footer">
+        <button type="button" class="btn-primary" id="closeReaderModalFooter" style="padding: 0.6rem 1.4rem; font-size: 0.9rem;">
+          Done Reading
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastMessage" class="toast">Code copied to clipboard!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
